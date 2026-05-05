@@ -1,6 +1,6 @@
 # Eskom Load Shedding Dashboard
 
-A client-side web dashboard that tracks and predicts Eskom load shedding stages using a weighted linear regression model — built as a GIT programme application project.
+A client-side web dashboard that tracks and predicts Eskom load shedding stages using a weighted linear regression model 
 
 **Live demo:** *(Deploy to GitHub Pages — see setup below)*
 
